@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 740" role="img"><title>Connection board schematic</title><style>text{font-family:Arial,Helvetica,sans-serif;font-size:16px;fill:#222}.b{font-weight:bold}.h{font-size:22px;font-weight:bold}</style><rect width="1000" height="740" fill="#fff"/>
+<text x="30" y="38" text-anchor="start" class="h">Connection board, version 1 prototype</text>
+<rect x="225" y="75" width="545" height="580" rx="8" fill="#F1F8F4" stroke="#2E8B62" stroke-width="2"/>
+<text x="240" y="98" text-anchor="start" class="b">Connection board</text>
+<path d="M250 170H720" fill="none" stroke="#1F6FD0" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M250 310H720" fill="none" stroke="#9A5FB0" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M250 450H720" fill="none" stroke="#8E9299" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M250 540H330" fill="none" stroke="#E8702A" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M330 540V459A9 9 0 0 1 330 441V319A9 9 0 0 1 330 301V179A9 9 0 0 1 330 161V130" fill="none" stroke="#E8702A" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M250 580H600" fill="none" stroke="#6B6B6B" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M600 580V459A9 9 0 0 1 600 441V319A9 9 0 0 1 600 301V205" fill="none" stroke="#6B6B6B" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M250 620H650" fill="none" stroke="#D0342C" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M650 620V494A9 9 0 0 1 650 476V459A9 9 0 0 1 650 441V354A9 9 0 0 1 650 336V319A9 9 0 0 1 650 301V240" fill="none" stroke="#D0342C" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M330 130H490V170" fill="none" stroke="#E8702A" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="375" y="118" width="70" height="24" fill="#CFE8F7" stroke="#333" stroke-width="2"/>
+<text x="410" y="136" text-anchor="middle" class="">4.7k</text>
+<text x="368" y="120" text-anchor="end" class="b">R1</text>
+<circle cx="490" cy="170" r="6" fill="#1F6FD0"/>
+<path d="M600 205H720" fill="none" stroke="#6B6B6B" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M650 240H720" fill="none" stroke="#D0342C" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="710" y="150" width="42" height="110" rx="4" fill="#222"/>
+<circle cx="731" cy="170" r="8" fill="#ddd"/><path d="M739 170H800" stroke="#E3B505" stroke-width="5"/>
+<text x="808" y="176" text-anchor="start" class="">DQ (yellow)</text>
+<circle cx="731" cy="205" r="8" fill="#ddd"/><path d="M739 205H800" stroke="#111" stroke-width="5"/>
+<text x="808" y="211" text-anchor="start" class="">GND (black)</text>
+<circle cx="731" cy="240" r="8" fill="#ddd"/><path d="M739 240H800" stroke="#D0342C" stroke-width="5"/>
+<text x="808" y="246" text-anchor="start" class="">5V (red)</text>
+<text x="985" y="211" text-anchor="end" class="b">Outdoor</text>
+<text x="130" y="176" text-anchor="end" class="">GPIO3 (blue)</text>
+<path d="M330 270H490V310" fill="none" stroke="#E8702A" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="375" y="258" width="70" height="24" fill="#CFE8F7" stroke="#333" stroke-width="2"/>
+<text x="410" y="276" text-anchor="middle" class="">4.7k</text>
+<text x="368" y="260" text-anchor="end" class="b">R2</text>
+<circle cx="330" cy="270" r="6" fill="#E8702A"/>
+<circle cx="600" cy="345" r="6" fill="#6B6B6B"/>
+<circle cx="650" cy="380" r="6" fill="#D0342C"/>
+<circle cx="490" cy="310" r="6" fill="#9A5FB0"/>
+<path d="M600 345H720" fill="none" stroke="#6B6B6B" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M650 380H720" fill="none" stroke="#D0342C" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="710" y="290" width="42" height="110" rx="4" fill="#222"/>
+<circle cx="731" cy="310" r="8" fill="#ddd"/><path d="M739 310H800" stroke="#E3B505" stroke-width="5"/>
+<text x="808" y="316" text-anchor="start" class="">DQ (yellow)</text>
+<circle cx="731" cy="345" r="8" fill="#ddd"/><path d="M739 345H800" stroke="#111" stroke-width="5"/>
+<text x="808" y="351" text-anchor="start" class="">GND (black)</text>
+<circle cx="731" cy="380" r="8" fill="#ddd"/><path d="M739 380H800" stroke="#D0342C" stroke-width="5"/>
+<text x="808" y="386" text-anchor="start" class="">5V (red)</text>
+<text x="985" y="351" text-anchor="end" class="b">Radon air</text>
+<text x="130" y="316" text-anchor="end" class="">GPIO4 (purple)</text>
+<path d="M330 410H490V450" fill="none" stroke="#E8702A" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="375" y="398" width="70" height="24" fill="#CFE8F7" stroke="#333" stroke-width="2"/>
+<text x="410" y="416" text-anchor="middle" class="">4.7k</text>
+<text x="368" y="400" text-anchor="end" class="b">R3</text>
+<circle cx="330" cy="410" r="6" fill="#E8702A"/>
+<circle cx="600" cy="485" r="6" fill="#6B6B6B"/>
+<circle cx="650" cy="520" r="6" fill="#D0342C"/>
+<circle cx="490" cy="450" r="6" fill="#8E9299"/>
+<path d="M600 485H720" fill="none" stroke="#6B6B6B" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M650 520H720" fill="none" stroke="#D0342C" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="710" y="430" width="42" height="110" rx="4" fill="#222"/>
+<circle cx="731" cy="450" r="8" fill="#ddd"/><path d="M739 450H800" stroke="#E3B505" stroke-width="5"/>
+<text x="808" y="456" text-anchor="start" class="">DQ (yellow)</text>
+<circle cx="731" cy="485" r="8" fill="#ddd"/><path d="M739 485H800" stroke="#111" stroke-width="5"/>
+<text x="808" y="491" text-anchor="start" class="">GND (black)</text>
+<circle cx="731" cy="520" r="8" fill="#ddd"/><path d="M739 520H800" stroke="#D0342C" stroke-width="5"/>
+<text x="808" y="526" text-anchor="start" class="">5V (red)</text>
+<text x="985" y="491" text-anchor="end" class="b">Water line</text>
+<text x="130" y="456" text-anchor="end" class="">GPIO5 (grey)</text>
+<rect x="234" y="140" width="32" height="340" rx="4" fill="#222"/><rect x="234" y="518" width="32" height="124" rx="4" fill="#222"/>
+<circle cx="250" cy="170" r="8" fill="#ddd"/><path d="M242 170H140" stroke="#1F6FD0" stroke-width="5"/>
+<circle cx="250" cy="310" r="8" fill="#ddd"/><path d="M242 310H140" stroke="#9A5FB0" stroke-width="5"/>
+<circle cx="250" cy="450" r="8" fill="#ddd"/><path d="M242 450H140" stroke="#8E9299" stroke-width="5"/>
+<circle cx="250" cy="540" r="8" fill="#ddd"/><path d="M242 540H140" stroke="#E8702A" stroke-width="5"/>
+<circle cx="250" cy="580" r="8" fill="#ddd"/><path d="M242 580H140" stroke="#8A6A3B" stroke-width="5"/>
+<circle cx="250" cy="620" r="8" fill="#ddd"/><path d="M242 620H140" stroke="#D0342C" stroke-width="5"/>
+<text x="130" y="546" text-anchor="end" class="">3V3 (orange)</text>
+<text x="130" y="586" text-anchor="end" class="">GND (brown)</text>
+<text x="130" y="626" text-anchor="end" class="">5V (red)</text>
+<text x="30" y="110" text-anchor="start" class="b">To the ESP32</text>
+<text x="985" y="110" text-anchor="end" class="b">To the DS18B20 probes</text>
+<text x="30" y="695" text-anchor="start" class="">A dot is a connection. Lines that jump over each other are not connected.</text>
+<text x="30" y="720" text-anchor="start" class="b">The resistors go to 3V3, never to 5V.</text></svg>

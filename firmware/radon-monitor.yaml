@@ -1,0 +1,31 @@
+# Radon system monitor. Same file for version 1 (prototype) and version 2 (PCB).
+
+packages:
+  temperatures: !include packages/temperatures.yaml
+  # Optional sensors, version 2 board only. Remove the # to enable them.
+  # heater: !include packages/heater.yaml
+  # air_pressure: !include packages/air-pressure.yaml
+
+esphome:
+  name: utility-temp-monitor
+  friendly_name: Utility & Outdoor Temperatures
+
+esp32:
+  board: esp32-s3-devkitc-1
+  variant: esp32s3
+  flash_size: 4MB
+  framework:
+    type: esp-idf
+
+# Required for USB logs on the ESP32-S3 SuperMini
+logger:
+  hardware_uart: USB_SERIAL_JTAG
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+
+api:
+
+ota:
+  - platform: esphome

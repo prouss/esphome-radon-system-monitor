@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img"><title>Version 1 prototype wiring</title><style>text{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#222}.b{font-weight:bold;font-size:17px}</style><rect width="900" height="560" fill="#fff"/><text x="30" y="36" class="b">Version 1 prototype wiring</text>
+<rect x="40" y="70" width="170" height="400" rx="10" fill="#E3F2EC" stroke="#0F6E56"/><text x="125" y="98" class="b" text-anchor="middle">ESP32-S3</text><text x="125" y="118" text-anchor="middle">SuperMini</text>
+<path d="M210 145H560V385H620" fill="none" stroke="#D0342C" stroke-width="3" stroke-linejoin="round"/>
+<path d="M210 175H250V375H400" fill="none" stroke="#2B7BBB" stroke-width="3" stroke-linejoin="round"/>
+<path d="M210 455H230V500H860V440H820" fill="none" stroke="#777" stroke-width="3" stroke-linejoin="round"/>
+<path d="M210 220H620" fill="none" stroke="#B07012" stroke-width="3" stroke-linejoin="round"/>
+<text x="200" y="225" text-anchor="end" class="">GPIO3</text>
+<path d="M250 175H400V220" fill="none" stroke="#2B7BBB" stroke-width="3" stroke-linejoin="round"/>
+<rect x="392" y="184" width="16" height="26" fill="#fff" stroke="#444" stroke-width="2"/>
+<text x="416" y="203" text-anchor="start" class="">4.7 kΩ</text>
+<circle cx="400" cy="220" r="5" fill="#B07012"/>
+<rect x="620" y="168" width="200" height="84" rx="8" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="630" y="190" text-anchor="start" class="">VDD (red)</text>
+<text x="630" y="225" text-anchor="start" class="">DQ (yellow)</text>
+<text x="630" y="245" text-anchor="start" class="">GND (black)</text>
+<text x="810" y="190" text-anchor="end" class="b">Outdoor</text>
+<text x="810" y="225" text-anchor="end" class="">DS18B20</text>
+<path d="M560 185H620" fill="none" stroke="#D0342C" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="560" cy="185" r="5" fill="#D0342C"/>
+<path d="M820 240H860" fill="none" stroke="#777" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="860" cy="240" r="5" fill="#777"/>
+<circle cx="250" cy="175" r="5" fill="#2B7BBB"/>
+<path d="M210 320H620" fill="none" stroke="#B07012" stroke-width="3" stroke-linejoin="round"/>
+<text x="200" y="325" text-anchor="end" class="">GPIO4</text>
+<path d="M250 275H400V320" fill="none" stroke="#2B7BBB" stroke-width="3" stroke-linejoin="round"/>
+<rect x="392" y="284" width="16" height="26" fill="#fff" stroke="#444" stroke-width="2"/>
+<text x="416" y="303" text-anchor="start" class="">4.7 kΩ</text>
+<circle cx="400" cy="320" r="5" fill="#B07012"/>
+<rect x="620" y="268" width="200" height="84" rx="8" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="630" y="290" text-anchor="start" class="">VDD (red)</text>
+<text x="630" y="325" text-anchor="start" class="">DQ (yellow)</text>
+<text x="630" y="345" text-anchor="start" class="">GND (black)</text>
+<text x="810" y="290" text-anchor="end" class="b">Radon air</text>
+<text x="810" y="325" text-anchor="end" class="">DS18B20</text>
+<path d="M560 285H620" fill="none" stroke="#D0342C" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="560" cy="285" r="5" fill="#D0342C"/>
+<path d="M820 340H860" fill="none" stroke="#777" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="860" cy="340" r="5" fill="#777"/>
+<circle cx="250" cy="275" r="5" fill="#2B7BBB"/>
+<path d="M210 420H620" fill="none" stroke="#B07012" stroke-width="3" stroke-linejoin="round"/>
+<text x="200" y="425" text-anchor="end" class="">GPIO5</text>
+<path d="M250 375H400V420" fill="none" stroke="#2B7BBB" stroke-width="3" stroke-linejoin="round"/>
+<rect x="392" y="384" width="16" height="26" fill="#fff" stroke="#444" stroke-width="2"/>
+<text x="416" y="403" text-anchor="start" class="">4.7 kΩ</text>
+<circle cx="400" cy="420" r="5" fill="#B07012"/>
+<rect x="620" y="368" width="200" height="84" rx="8" fill="#EEEDFE" stroke="#534AB7"/>
+<text x="630" y="390" text-anchor="start" class="">VDD (red)</text>
+<text x="630" y="425" text-anchor="start" class="">DQ (yellow)</text>
+<text x="630" y="445" text-anchor="start" class="">GND (black)</text>
+<text x="810" y="390" text-anchor="end" class="b">Water line</text>
+<text x="810" y="425" text-anchor="end" class="">DS18B20</text>
+<path d="M860 240V440" fill="none" stroke="#777" stroke-width="3" stroke-linejoin="round"/>
+<text x="200" y="150" text-anchor="end" class="">5V</text>
+<text x="200" y="180" text-anchor="end" class="">3V3</text>
+<text x="200" y="460" text-anchor="end" class="">GND</text>
+<path d="M40 535h28" stroke="#D0342C" stroke-width="4"/>
+<text x="76" y="540" text-anchor="start" class="">5V</text>
+<path d="M130 535h28" stroke="#2B7BBB" stroke-width="4"/>
+<text x="166" y="540" text-anchor="start" class="">3V3</text>
+<path d="M230 535h28" stroke="#777" stroke-width="4"/>
+<text x="266" y="540" text-anchor="start" class="">GND</text>
+<path d="M340 535h28" stroke="#B07012" stroke-width="4"/>
+<text x="376" y="540" text-anchor="start" class="">1-Wire data</text></svg>

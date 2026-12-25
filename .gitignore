@@ -1,0 +1,12 @@
+# ESPHome
+secrets.yaml
+.esphome/
+# KiCad
+*.kicad_prl
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+~*.lck
+# Gerbers are attached to Releases
+gerbers/

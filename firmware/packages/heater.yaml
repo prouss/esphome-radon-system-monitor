@@ -1,0 +1,11 @@
+# Optional: DS18B20 on a future heater (connector J6)
+one_wire:
+  - platform: gpio
+    pin: GPIO6
+    id: bus_heater
+
+sensor:
+  - platform: dallas_temp
+    one_wire_id: bus_heater
+    name: "Heater Temperature"
+    update_interval: 60s

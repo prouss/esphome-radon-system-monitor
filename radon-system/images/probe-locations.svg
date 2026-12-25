@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 970" role="img"><title>Probe locations on the radon system</title><style>text{font-family:Arial,Helvetica,sans-serif;fill:#222}.h{font-size:22px;font-weight:bold}.b{font-size:17px;font-weight:bold}.t{font-size:15px}.l{stroke:#777;stroke-width:1.2;fill:none}.c{stroke:#111;stroke-width:5;fill:none;stroke-linejoin:round;stroke-linecap:round}</style><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs><rect width="1000" height="970" fill="#fff"/>
+<text x="30" y="40" class="h" text-anchor="start">Probe locations (not to scale)</text>
+<path d="M330 460V95" stroke="#4A4E54" stroke-width="62" fill="none" stroke-linejoin="round"/><path d="M330 460V95" stroke="#8B9097" stroke-width="56" fill="none" stroke-linejoin="round"/>
+<path d="M610 420V330Q610 260 540 260H440Q350 260 331 190" stroke="#4A4E54" stroke-width="62" fill="none" stroke-linejoin="round"/><path d="M610 420V330Q610 260 540 260H440Q350 260 331 190" stroke="#8B9097" stroke-width="56" fill="none" stroke-linejoin="round"/>
+<path d="M610 580V730Q610 800 540 800H130" stroke="#4A4E54" stroke-width="62" fill="none" stroke-linejoin="round"/><path d="M610 580V730Q610 800 540 800H130" stroke="#8B9097" stroke-width="56" fill="none" stroke-linejoin="round"/>
+<path d="M330 215V150" stroke="#8B9097" stroke-width="56"/>
+<rect x="290" y="440" width="80" height="50" rx="4" fill="#6B7077" stroke="#4A4E54" stroke-width="2"/>
+<path d="M285 95L330 68L375 95z" fill="#fff" stroke="#555" stroke-width="3"/>
+<path d="M330 490V570Q330 655 430 655H580" stroke="#2A2A2A" stroke-width="30" fill="none"/><path d="M330 490V570Q330 655 430 655H580" stroke="#CFE6F5" stroke-width="12" fill="none"/>
+<rect x="573" y="415" width="74" height="42" fill="#222"/><rect x="573" y="560" width="74" height="42" fill="#222"/>
+<path d="M578 457H642L700 498V522L642 560H578L520 522V498z" fill="#F4F2EC" stroke="#777" stroke-width="3"/>
+<text x="610" y="516" class="b" text-anchor="middle">FAN</text>
+<rect x="330" y="762" width="28" height="7" fill="#C9BFA9"/><rect x="330" y="762" width="28" height="150" fill="#D9CFB8" stroke="#8A7F66" stroke-width="2"/><rect x="329" y="772" width="30" height="56" fill="#8B9097"/>
+<path d="M610 690V630" stroke="#2B7BBB" stroke-width="4" fill="none" marker-end="url(#a)"/>
+<path d="M430 786H510" stroke="#2B7BBB" stroke-width="4" fill="none" marker-end="url(#a)"/>
+<path d="M145 786H205" stroke="#2B7BBB" stroke-width="4" fill="none" marker-end="url(#a)"/>
+<path d="M610 400V340" stroke="#2B7BBB" stroke-width="4" fill="none" marker-end="url(#a)"/>
+<path d="M520 260H450" stroke="#2B7BBB" stroke-width="4" fill="none" marker-end="url(#a)"/>
+<path d="M330 180V120" stroke="#2B7BBB" stroke-width="4" fill="none" marker-end="url(#a)"/>
+<path d="M450 655H550" stroke="#1C5A8C" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<path d="M321 518h18v26h-18z" fill="#F5F0DC" stroke="#8A7F55" stroke-width="2"/>
+<path class="c" d="M425 395Q425 345 400 360Q385 370 385 400V735H440"/><rect x="420" y="395" width="10" height="48" rx="4" fill="#C9CDD2" stroke="#555"/>
+<path class="c" d="M333 531L370 566V750H440"/><path class="c" d="M530 712H590Q602 712 602 726Q602 813 530 813H290"/><rect x="225" y="806" width="66" height="14" rx="5" fill="#E3E6EA" stroke="#333"/><circle cx="579" cy="712" r="9" fill="#fff" stroke="#999"/>
+<rect x="440" y="690" width="90" height="66" rx="5" fill="#E2E4E3" stroke="#777" stroke-width="2"/>
+<text x="485" y="728" class="b" text-anchor="middle">ESP32</text>
+<circle cx="455" cy="418" r="16" fill="#C8371B"/><text x="455" y="424" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#fff">1</text>
+<circle cx="258" cy="742" r="16" fill="#C8371B"/><text x="258" y="748" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#fff">2</text>
+<circle cx="292" cy="531" r="16" fill="#C8371B"/><text x="292" y="537" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#fff">3</text>
+<path class="l" d="M375 88L480 88"/>
+<text x="486" y="93" class="b" text-anchor="start">Outlet vent cap</text>
+<path class="l" d="M361 150L480 150"/>
+<text x="486" y="155" class="b" text-anchor="start">Exit pipe, 4&quot; PVC</text>
+<path class="l" d="M700 510L740 470"/>
+<text x="746" y="475" class="b" text-anchor="start">Radon fan</text>
+<text x="746" y="495" class="t" text-anchor="start">2 speeds, used on low</text>
+<path class="l" d="M647 435L740 395"/>
+<text x="746" y="400" class="b" text-anchor="start">Flexible couplings</text>
+<path class="l" d="M588 712L740 712"/>
+<text x="746" y="717" class="b" text-anchor="start">Sealed hole</text>
+<text x="746" y="737" class="t" text-anchor="start">Air probe cable enters here</text>
+<path class="l" d="M299 190L240 190"/>
+<text x="234" y="195" class="b" text-anchor="end">Tee-wye</text>
+<path class="l" d="M290 466L240 466"/>
+<text x="234" y="471" class="b" text-anchor="end">Cap (drain point)</text>
+<path class="l" d="M321 610L240 610"/>
+<text x="234" y="615" class="b" text-anchor="end">Condensate line</text>
+<text x="234" y="635" class="t" text-anchor="end">1/2&quot; vinyl, insulated</text>
+<text x="232" y="739" class="b" text-anchor="end">Radon air probe</text>
+<text x="232" y="759" class="t" text-anchor="end">in the pipe, inside the house</text>
+<text x="130" y="850" class="t" text-anchor="start">From under the slab</text>
+<text x="318" y="895" class="b" text-anchor="end">INSIDE THE HOUSE</text>
+<text x="370" y="895" class="b" text-anchor="start">OUTSIDE</text>
+<path class="l" d="M471 418H545V360H560" style="display:none"/>
+<circle cx="46" cy="940" r="16" fill="#C8371B"/><text x="46" y="946" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#fff">1</text>
+<text x="72" y="946" class="b" text-anchor="start">Outdoor probe, in open air</text>
+<circle cx="330" cy="940" r="16" fill="#C8371B"/><text x="330" y="946" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#fff">2</text>
+<text x="356" y="946" class="b" text-anchor="start">Radon air probe</text>
+<circle cx="530" cy="940" r="16" fill="#C8371B"/><text x="530" y="946" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#fff">3</text>
+<text x="556" y="946" class="b" text-anchor="start">Water line probe, top of the condensate line</text>
+</svg>

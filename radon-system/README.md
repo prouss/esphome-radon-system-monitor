@@ -1,0 +1,70 @@
+# The radon system
+
+A fan pulls air from under the basement slab and releases it outdoors through a vertical pipe. This is called sub-slab depressurization.
+
+![Fan and pipes on the outside wall](images/radon-system-outside.jpg)
+
+## The house
+
+- Three storeys: basement, first floor and second floor
+- Heated floors
+- Styrofoam insulation under the slab
+
+## Air path
+
+1. Hole in the slab, about 1 ft from the edge, midway along one side
+2. 4" pipe through the basement wall
+3. Radon fan, outdoors
+4. Tee-wye, then the vertical exit pipe
+5. Vent cap at the outlet
+
+The hole is not at the ideal position in the centre of the slab. It was the practical choice, and the radon detectors show whether it is good enough.
+
+## Water path
+
+Water that condenses in the exit pipe falls to the bottom of the tee-wye, which is closed with a cap. A 1/2" insulated vinyl tube carries it from the cap to the 4" pipe below the fan. It then flows back under the slab, where the soil absorbs it.
+
+This tube links the outlet side of the fan to its suction side, so a little air probably circulates through it.
+
+## Fan speed
+
+The fan has two speeds and runs on **low**, to limit the heat lost from the heated slab. The trade-off is less suction and less warm air in the outdoor pipe.
+
+If you do the same, check your radon level with the fan on low.
+
+## Manometer
+
+The manometer that came with the fan reads **0.4 inches of water**, about 100 Pa. It shows how hard the fan is pulling. It does not show the radon level or the airflow.
+
+The normal value differs in each house. Write yours on the pipe and look for changes:
+
+| Reading | Possible meaning |
+|---|---|
+| Usual value | Normal |
+| Zero (both sides level) | Fan stopped, or pipe blocked |
+| Clearly lower | Outlet partly blocked, or air leak |
+| Clearly higher | Restriction before the fan, such as water in the pipe |
+
+## Installing the probes
+
+[Test the probes in ice water](../hardware/ds18b20-probes.md) before you seal them in place.
+
+![How the probes are sealed](images/probe-installation.svg)
+
+**Outdoor probe:** hangs in open air near the exit pipe.
+
+**Radon air probe:** the cable enters the 4" pipe through a small hole below the fan, sealed with silicone. It runs back inside the pipe, so the probe sits in the section inside the house.
+
+![Cable entry sealed with white silicone](images/radon-air-probe.jpg)
+
+**Water line probe:** a hole in soft vinyl tube is hard to seal, so the cable goes through a rigid coupling instead:
+
+1. Drill a hole at 45° in the centre of a 1/2" nylon coupling.
+2. Pass the probe cable through it, with the probe on the inside.
+3. Seal the hole with marine epoxy and let it cure completely.
+4. Cut the vinyl tube near the top and insert the coupling.
+5. Check for leaks, then cover everything with foam insulation.
+
+Nylon is difficult to glue, so check this seal from time to time. The coupling is not designed for sunlight, so keep it covered.
+
+See the [parts list](bom.md) and [cold climate notes](cold-climate.md).

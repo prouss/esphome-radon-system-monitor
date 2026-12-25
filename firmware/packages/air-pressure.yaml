@@ -1,0 +1,17 @@
+# Optional: Sensirion SDP810-500Pa (connector J7)
+i2c:
+  sda: GPIO7
+  scl: GPIO8
+  scan: true
+
+sensor:
+  - platform: sdp3x
+    name: "Air Pressure"
+    address: 0x25
+    measurement_mode: differential_pressure
+    update_interval: 60s
+    # The driver reports hPa. Convert to Pa.
+    unit_of_measurement: "Pa"
+    accuracy_decimals: 1
+    filters:
+      - multiply: 100

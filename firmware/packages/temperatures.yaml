@@ -1,0 +1,27 @@
+# Three DS18B20 probes, each on its own 1-Wire bus
+one_wire:
+  - platform: gpio
+    pin: GPIO3
+    id: bus_outdoor
+  - platform: gpio
+    pin: GPIO4
+    id: bus_radon
+  - platform: gpio
+    pin: GPIO5
+    id: bus_water
+
+sensor:
+  - platform: dallas_temp
+    one_wire_id: bus_outdoor
+    name: "Outdoor Temperature"
+    update_interval: 60s
+
+  - platform: dallas_temp
+    one_wire_id: bus_radon
+    name: "Radon Evacuation Air Temperature"
+    update_interval: 60s
+
+  - platform: dallas_temp
+    one_wire_id: bus_water
+    name: "Water Evacuation Line Temperature"
+    update_interval: 60s

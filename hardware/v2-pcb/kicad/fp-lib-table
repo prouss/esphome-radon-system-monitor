@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "daughter-board")(type "KiCad")(uri "${KIPRJMOD}/daughter-board.pretty")(options "")(descr "Project footprints"))
+)
