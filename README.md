@@ -58,4 +58,8 @@ Both use the same firmware.
 
 ## License
 
-TODO: choose a license. Without one, others may not legally reuse this work. Common choices are MIT for the firmware and CERN-OHL for the PCB.
+- **Code:** [MIT](LICENSES/MIT.txt)
+- **Version 2 PCB:** [CERN-OHL-W v2](LICENSES/CERN-OHL-W-2.0.txt)
+- **Documentation and photos:** [CC BY 4.0](LICENSES/CC-BY-4.0.txt)
+
+See [LICENSE.md](LICENSE.md) for the details, including the KiCad footprints.

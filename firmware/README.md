@@ -43,3 +43,7 @@ ESPHome's [`sdp3x`](https://esphome.io/components/sensor/sdp3x/) component also 
 The sign depends on which port is connected to the pipe. If the value is negative, swap the tubes or use `multiply: -100`.
 
 The configuration was checked with ESPHome 2026.12.2.
+
+## License
+
+[MIT](../LICENSES/MIT.txt)

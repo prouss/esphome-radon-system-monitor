@@ -38,3 +38,7 @@ On the JST-XH connectors, pin 1 has the square-shaped pad. J7 follows the pin or
 Leave out R5 and R6 if your SDP810 is on a module that already has I²C pull-up resistors.
 
 See the [parts list](bom.md).
+
+## License
+
+Copyright 2026 Pierre Rousseau. Licensed under [CERN-OHL-W v2](../../LICENSES/CERN-OHL-W-2.0.txt), without any warranty. See the [full notice](../../LICENSE.md#pcb-notice). The footprints in `kicad/daughter-board.pretty` come from the KiCad libraries and keep [their own license](../../LICENSE.md#kicad-footprints).
