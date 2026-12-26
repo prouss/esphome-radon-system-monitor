@@ -10,6 +10,8 @@ Temperature monitoring for a home radon mitigation system in a cold climate, bui
 
 The radon fan and most of its pipe are outdoors. The air pulled from under the slab is humid, so water condenses in the cold pipe and must drain without freezing. This project records the temperatures that show whether that is a risk.
 
+The first radon test, in the winter of 2020-2021, showed **229 Bq/m³** in the basement. The Canadian guideline is 200 Bq/m³. Sealing gaps and more ventilation lowered it to around 130, but it rose above **300 Bq/m³** in the summer of 2026, when foundation repairs exposed the stone under the slab. Sealing the openings again was not enough to get below the guideline. The fan was then started. After about 7 weeks with the fan on low, the average is **73 Bq/m³**. See the [radon measurements](docs/radon-measurements.md).
+
 ## What is measured
 
 | Sensor | Location | Purpose | Status |
@@ -28,7 +30,7 @@ The radon fan and most of its pipe are outdoors. The air pulled from under the s
 2. **The ESPHome project**: [firmware](firmware/README.md), [hardware overview](hardware/README.md) and [prototype assembly](hardware/v1-prototype/README.md)
 3. **[The version 2 PCB](hardware/v2-pcb/README.md)**: a small board with plug-in connectors
 
-Also see [Home Assistant](docs/home-assistant.md) and [results](docs/results.md).
+Also see [Home Assistant](docs/home-assistant.md), [radon measurements](docs/radon-measurements.md) and [results](docs/results.md).
 
 ## Which version?
 

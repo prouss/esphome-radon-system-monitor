@@ -4,11 +4,18 @@ A fan pulls air from under the basement slab and releases it outdoors through a 
 
 ![Fan and pipes on the outside wall](images/radon-system-outside.jpg)
 
+## Why it was installed
+
+A 90-day laboratory test measured 229 Bq/m³ in the basement, above the Canadian guideline of 200 Bq/m³. Sealing the gaps around the drains and pipes, and running the air exchanger continuously, lowered the average to around 130.
+
+In the summer of 2026, part of the wall insulation was removed to repair foundation cracks. This exposed the crushed stone at the edge of the slab, and the average rose above 300 Bq/m³, with peaks around 400. The cracks were repaired and the edge of the slab was closed with foam, but the radon stayed above the guideline. The radon system was started after that. See the [radon measurements](../docs/radon-measurements.md).
+
 ## The house
 
 - Three storeys: basement, first floor and second floor
 - Heated floors
 - Styrofoam insulation under the slab
+- Styrofoam on the foundation walls, installed before the slab was poured, so it also fills the space between the wall and the slab
 
 ## Air path
 
@@ -18,7 +25,7 @@ A fan pulls air from under the basement slab and releases it outdoors through a 
 4. Tee-wye, then the vertical exit pipe
 5. Vent cap at the outlet
 
-The hole is not at the ideal position in the centre of the slab. It was the practical choice, and the radon detectors show whether it is good enough.
+The hole is not at the ideal position in the centre of the slab. It was the practical choice, and the first [radon measurements](../docs/radon-measurements.md) are good.
 
 ## Water path
 
@@ -30,7 +37,7 @@ This tube links the outlet side of the fan to its suction side, so a little air 
 
 The fan has two speeds and runs on **low**, to limit the heat lost from the heated slab. The trade-off is less suction and less warm air in the outdoor pipe.
 
-If you do the same, check your radon level with the fan on low.
+Low speed has been enough so far: the basement average is 73 Bq/m³, compared with more than 300 in the summer before the fan and 229 in the first test. The air exchanger is back in automatic mode ([details and limits](../docs/radon-measurements.md)). If you do the same, check your own radon level with the fan on low.
 
 ## Manometer
 
