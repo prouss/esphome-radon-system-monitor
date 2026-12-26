@@ -4,6 +4,7 @@
 
 - Version 1 prototype: three temperature probes, working
 - Version 2 PCB: designed, not yet built
+- Version 2 PCB, revision 4: license printed on the bottom. No change to the circuit or the traces.
 - Licenses: MIT for the code, CERN-OHL-W v2 for the PCB, CC BY 4.0 for the documentation
 - Radon measurements since 2020, with the changes made to the house before the fan
 - Guide to test DS18B20 probes in ice water

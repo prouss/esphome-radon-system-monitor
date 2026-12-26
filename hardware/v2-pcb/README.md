@@ -2,7 +2,7 @@
 
 > **Status: not yet built or tested.** The design passes KiCad's electrical design rule checks, but no board has been made.
 
-![Board: top view on the left, bottom copper on the right](images/board-preview.png)
+![Board: top view on the left, bottom view on the right](images/board-preview.png)
 
 The ESP32-S3 SuperMini plugs on top of this board, without wires. The sensors plug into JST-XH connectors.
 

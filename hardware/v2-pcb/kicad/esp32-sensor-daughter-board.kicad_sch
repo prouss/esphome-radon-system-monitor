@@ -1,7 +1,8 @@
 (kicad_sch (version 20230121) (generator eeschema)
 (uuid 0c54d084-e662-4492-80fa-333573d4a302)
 (paper "A4")
-(title_block (title "ESP32-S3 sensor daughter board") (date "2026-12-25") (rev "3"))
+(title_block (title "ESP32-S3 sensor daughter board") (date "2026-12-26") (rev "4")
+    (comment 1 "Licensed under CERN-OHL-W v2"))
 (lib_symbols
 (symbol "Connector_Generic:Conn_01x05" (pin_names (offset 1.016) hide) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 7.62 0)
