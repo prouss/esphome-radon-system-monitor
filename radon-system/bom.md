@@ -12,7 +12,7 @@
 | 2 | Flexible couplings, 4" (TODO: confirm size and brand) | [Amazon B0H71YWGXG](https://www.amazon.ca/dp/B0H71YWGXG) |
 | 1 | Outlet vent cap for 4" Schedule 40 pipe | [Amazon B0FBW7RF67](https://www.amazon.ca/dp/B0FBW7RF67) |
 | 1 | U-tube manometer | Supplied with the fan |
-| TODO | Solvent cement for RadonX | |
+| 1 | PVC cement, medium gray, one step, 118 ml. **Not the recommended one:** see [the note](README.md#pipe-cement). | Oatey 48928 |
 | TODO | Pipe supports | |
 
 The RadonX manufacturer says not to mix its pipe, fittings or cement with other brands.

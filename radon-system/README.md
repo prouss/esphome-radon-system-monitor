@@ -27,6 +27,12 @@ In the summer of 2026, part of the wall insulation was removed to repair foundat
 
 The hole is not at the ideal position in the centre of the slab. It was the practical choice, and the first [radon measurements](../docs/radon-measurements.md) are good.
 
+## Pipe cement
+
+> **Use the cement recommended by the pipe manufacturer.** For RadonX, IPEX specifies its yellow RadonX cement (for example 286505, 473 ml) with System 636 primer, and says not to use any other cement.
+
+The RadonX cement could not be found when this system was built, so the joints were made with Oatey Medium Gray One Step PVC Cement (48928). It is a general PVC cement, not the one IPEX specifies for RadonX. If you can, order the RadonX cement before you start.
+
 ## Water path
 
 Water that condenses in the exit pipe falls to the bottom of the tee-wye, which is closed with a cap. A 1/2" insulated vinyl tube carries it from the cap to the 4" pipe below the fan. It then flows back under the slab, where the soil absorbs it.
