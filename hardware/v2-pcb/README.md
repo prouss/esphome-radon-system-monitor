@@ -24,9 +24,11 @@ On the JST-XH connectors, pin 1 has the square-shaped pad. J7 follows the pin or
 
 ## Order the board
 
-1. Download the Gerber zip from this repository's Releases page.
+1. Download the [Gerber zip for revision 4](fabrication/esp32-sensor-daughter-board-rev-4-gerbers.zip).
 2. Upload it to a PCB manufacturer. A 1-layer or 2-layer board works.
 3. Before ordering, print the board at 1:1 and check that your parts fit.
+
+The files in `fabrication/` are the Gerber and drill files exported from the KiCad project, zipped for upload to a manufacturer. Export them again when the design changes.
 
 ## Assemble
 

@@ -8,5 +8,5 @@ secrets.yaml
 *.kicad_sch-bak
 fp-info-cache
 ~*.lck
-# Gerbers are attached to Releases
+# Unzipped or older Gerbers. The current zip is in hardware/v2-pcb/fabrication/
 gerbers/

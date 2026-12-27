@@ -7,7 +7,7 @@ This repository uses a different license for each kind of content.
 | Content | Where | License |
 |---|---|---|
 | Code | `firmware/`, and the code examples in the documentation | [MIT](LICENSES/MIT.txt) |
-| Version 2 PCB: schematic, board, manufacturing files and parts list | `hardware/v2-pcb/`, and the Gerber files in the Releases | [CERN-OHL-W v2](LICENSES/CERN-OHL-W-2.0.txt) |
+| Version 2 PCB: schematic, board, manufacturing files and parts list | `hardware/v2-pcb/`, including the Gerber files in `fabrication/` | [CERN-OHL-W v2](LICENSES/CERN-OHL-W-2.0.txt) |
 | Documentation, diagrams and photos | Everything else | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
 | KiCad footprints, modified from the KiCad libraries | `hardware/v2-pcb/kicad/daughter-board.pretty/` | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt), with the KiCad exception below |
 
