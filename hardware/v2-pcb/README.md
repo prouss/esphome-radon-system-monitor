@@ -6,7 +6,7 @@
 
 The ESP32-S3 SuperMini plugs on top of this board, without wires. The sensors plug into JST-XH connectors.
 
-- 32 × 32.5 mm, all traces on one layer
+- 32 × 32.5 mm (1.26 × 1.28"), all traces on one layer
 - Through-hole parts only
 - [Schematic (PDF)](schematic.pdf) and [KiCad project](kicad/) (KiCad 7 or newer)
 

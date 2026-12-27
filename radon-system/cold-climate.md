@@ -4,7 +4,7 @@ This page separates what is known from what is still being checked. It will be u
 
 ## The problem
 
-Air from under the slab is humid. It cools in the outdoor pipe, and water condenses on the walls. Below 0 °C, this water can freeze.
+Air from under the slab is humid. It cools in the outdoor pipe, and water condenses on the walls. Below 0 °C (32 °F), this water can freeze.
 
 ## Where ice could form
 
@@ -20,7 +20,7 @@ Air from under the slab is humid. It cools in the outdoor pipe, and water conden
 - **Water line** is measured at the top of the condensate line, just below the exit pipe.
 - The difference between them gives an idea of how much the air and water cool outdoors.
 
-The lower end of the condensate line can freeze while the probe at the top still reads above 0 °C. Set alerts above freezing. 3 °C is a starting point, to be adjusted with experience.
+The lower end of the condensate line can freeze while the probe at the top still reads above 0 °C (32 °F). Set alerts above freezing. 3 °C (37.4 °F) is a starting point, to be adjusted with experience.
 
 ## Current protection
 

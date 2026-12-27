@@ -52,7 +52,7 @@ The USB charger is inside the box and connected to 120 V. A U-shaped adapter tur
 ### How this prototype was built
 
 - **Connector:** an Eaton 86W-SP-L 2-wire polarized connector. A part that stuck out on one side was cut off to fit in the box. The cut is outside the insulating body, and enough plastic remains around the contacts.
-- **Wires:** white to neutral and black to live. The connector has no ground contact, so the green wire was cut back, more than 1.5 cm from the live parts.
+- **Wires:** white to neutral and black to live. The connector has no ground contact, so the green wire was cut back, more than 1.5 cm (0.6") from the live parts.
 - **Outlet:** the cord is plugged into a GFCI-protected outlet.
 - **Mounting:** the photo shows the first version, held with double-sided tape. Use the method below instead.
 
@@ -66,7 +66,7 @@ Tape can let go with cold, heat and humidity. Hold the connector and the charger
 2. Push the charger all the way into the connector. No metal should be visible between them.
 3. Choose the mounts:
    - **Best:** mounts made to be glued with two-part epoxy. Use an epoxy whose label lists ABS, the plastic of this box, and your lowest winter temperature.
-   - **Simpler:** self-adhesive mounts with *high bond acrylic* tape, rated from -35 to 93 °C by [Panduit](https://www.panduit.com/content/dam/panduit/en/products/media/8/88/788/2788/111842788.pdf). Avoid rubber-based tape, which is for indoor use only.
+   - **Simpler:** self-adhesive mounts with *high bond acrylic* tape, rated from -35 to 93 °C (-31 to 199 °F) by [Panduit](https://www.panduit.com/content/dam/panduit/en/products/media/8/88/788/2788/111842788.pdf). Avoid rubber-based tape, which is for indoor use only.
 4. Work indoors at room temperature. Clean the bottom of the box with isopropyl alcohol and let it dry. For epoxy, sand the surface lightly first.
 5. Place at least one mount for the connector and one for the charger. Wait 24 hours for epoxy, or 8 hours for acrylic tape, before you load them.
 6. Put one cable tie around the connector and one around the charger. Tighten them until nothing moves, without crushing the parts. Use ties rated for your winter temperatures.
