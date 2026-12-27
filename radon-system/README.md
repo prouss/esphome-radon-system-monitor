@@ -27,15 +27,17 @@ In the summer of 2026, part of the wall insulation was removed to repair foundat
 
 The hole is not at the ideal position in the centre of the slab. It was the practical choice, and the first [radon measurements](../docs/radon-measurements.md) are good.
 
+The gaps between the pipes and the concrete are sealed with normal expanding foam.
+
 ## Pipe cement
 
 > **Use the cement recommended by the pipe manufacturer.** For RadonX, IPEX specifies its yellow RadonX cement (for example 286505, 473 ml) with System 636 primer, and says not to use any other cement.
 
-The RadonX cement could not be found when this system was built, so the joints were made with Oatey Medium Gray One Step PVC Cement (48928). It is a general PVC cement, not the one IPEX specifies for RadonX. If you can, order the RadonX cement before you start.
+The RadonX cement could not be found when this system was built, so the joints were made with Oatey medium gray PVC cement (48908). It is a general PVC cement, not the one IPEX specifies for RadonX. If you can, order the RadonX cement before you start.
 
 ## Water path
 
-Water that condenses in the exit pipe falls to the bottom of the tee-wye, which is closed with a cap. A 1/2" insulated vinyl tube carries it from the cap to the 4" pipe below the fan. It then flows back under the slab, where the soil absorbs it.
+Water that condenses in the exit pipe falls to the bottom of the tee-wye, which is closed with a cap. An insulated vinyl tube, 5/8" inside diameter, carries it from the cap to the 4" pipe below the fan. It then flows back under the slab, where the soil absorbs it. A male adapter connects the tube at each end.
 
 This tube links the outlet side of the fan to its suction side, so a little air probably circulates through it.
 
@@ -72,12 +74,14 @@ The normal value differs in each house. Write yours on the pipe and look for cha
 
 **Water line probe:** a hole in soft vinyl tube is hard to seal, so the cable goes through a rigid coupling instead:
 
-1. Drill a hole at 45° in the centre of a 1/2" nylon coupling.
+1. Drill a hole at 45° in the centre of a 1/2" polypropylene insert coupling.
 2. Pass the probe cable through it, with the probe on the inside.
 3. Seal the hole with marine epoxy and let it cure completely.
 4. Cut the vinyl tube near the top and insert the coupling.
 5. Check for leaks, then cover everything with foam insulation.
 
-Nylon is difficult to glue, so check this seal from time to time. The coupling is not designed for sunlight, so keep it covered.
+> **Better choice: a brass or PVC coupling.** The [epoxy manufacturer](https://datasheets.tdx.henkel.com/LEPAGE-Epoxy-Marine-en_CA.pdf) says not to use this epoxy on polypropylene or nylon, but recommends it for brass and PVC. The coupling used here is polypropylene, so the seal could come loose. Check it regularly for leaks.
+
+Keep the coupling covered with the foam insulation, to protect it from sunlight.
 
 See the [parts list](bom.md) and [cold climate notes](cold-climate.md).

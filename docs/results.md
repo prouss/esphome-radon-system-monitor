@@ -15,7 +15,3 @@ The manometer reads 0.4 in. of water. The Canadian guideline is 200 Bq/m³. This
 ## Temperatures
 
 TODO: add a Home Assistant graph from a cold period.
-
-## Lessons learned
-
-TODO

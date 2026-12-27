@@ -102,7 +102,6 @@ All the Corentium Home values come from the same monitor in the same room, so th
 
 | Period | Fan | Floor | Monitor | Average (Bq/m³) |
 |---|---|---|---|---|
-| Aug to Nov 2026 | None | First and second floors | View Plus | TODO, dates of the moves not recorded |
 | Nov 7 to Dec 26, 2026, about 7 weeks | Low | Second floor, bedroom | View Plus | **9** |
 
 The View Plus and View Radon averages come from the charts of the Airthings web dashboard, read on Dec 26, 2026. The long-term averages use one value every 4 hours. Some View Plus data is missing, mostly between Nov 19 and Nov 27.

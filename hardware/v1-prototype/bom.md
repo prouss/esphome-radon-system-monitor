@@ -7,7 +7,7 @@ The quantity is what one monitor uses. Several items are sold in larger packs.
 | Qty | Part | Reference | Notes |
 |---|---|---|---|
 | 1 | ESP32-S3 SuperMini | Aideepen FBBA0156-004, [Amazon B0H3PJD525](https://www.amazon.ca/dp/B0H3PJD525) | Pack of 4. Board marked HW-747 V0.0.2. |
-| 3 | DS18B20 waterproof probe | Esooho, [Amazon B012C597T0](https://www.amazon.ca/dp/B012C597T0) | Read 0 to 0.1 °C in [ice water](../ds18b20-probes.md). Test yours before installing. TODO: cable length. The radon air probe needs a longer cable. |
+| 3 | DS18B20 waterproof probe, 1 m cable | Esooho, [Amazon B012C597T0](https://www.amazon.ca/dp/B012C597T0) | Read 0 to 0.1 °C in [ice water](../ds18b20-probes.md). Test yours before installing. |
 | 3 | Resistor, 4.7 kΩ, 1%, 1/4 W | | |
 | 1 | Prototype board | PATIKIL, [Amazon B0FFGK7FK4](https://www.amazon.ca/dp/B0FFGK7FK4) | Cut to size for the [connection board](connection-board.svg) |
 | 6 | Dupont wires | | |
@@ -18,7 +18,9 @@ The quantity is what one monitor uses. Several items are sold in larger packs.
 | 1 | U-shaped USB-C adapter | QIANRENYANG, [Amazon B0BN9QPB5W](https://www.amazon.ca/dp/B0BN9QPB5W) | Turns the cable back beside the charger, so everything fits in the box |
 | 1 | USB-C cable, 6" | Vienceen, [Amazon B0DK2SKVQ2](https://www.amazon.ca/dp/B0DK2SKVQ2) | |
 | 1 | Power cord, 3 ft, 16/3 SJTW, 13 A, 125 V | Bergen Industries PS313163, [Amazon B07BQCMPF2](https://www.amazon.ca/dp/B07BQCMPF2) | Weather resistant. Plug at one end, bare wires at the other. |
-| 1 | Female connector, 3-prong (NEMA 5-15R) | | Fitted on the bare end of the cord, inside the box. TODO: model |
+| 1 | Female connector, 2-wire, polarized, 15 A, 125 V, white | Eaton 86W-SP-L | Fitted on the bare end of the cord, inside the box. It has no ground contact. Trimmed to fit: see [the notes](README.md#how-this-prototype-was-built). |
+| – | Double-sided tape | | For the low-voltage parts only |
+| 2 or more | Cable tie mounts, with cable ties | | For the connector and the charger. See [how to fasten them](README.md#fasten-the-120-v-parts). |
 
 ## Tools
 
